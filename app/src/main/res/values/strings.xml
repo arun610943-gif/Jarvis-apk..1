@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="accessibility_service_label">Jarvis</string>
+    <string name="accessibility_service_description">Allows Jarvis to read labels on the screen and tap, type, scroll, or press navigation buttons only when you ask it to complete a task on your phone.</string>
+    <string name="notification_channel_name">Jarvis</string>
+    <string name="notification_channel_description">Keeps offline wake word listening active while Jarvis runs in the background.</string>
+    <string name="notification_title">Jarvis</string>
+    <string name="notification_standby_text">listening for hey jarvis</string>
+    <string name="notification_task_text">running task</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <string name="status_standby">standby</string>
+    <string name="status_listening">listening</string>
+    <string name="status_thinking">thinking</string>
+    <string name="status_speaking">speaking</string>
+    <string name="status_missing_key">add your api key in settings</string>
+    <string name="status_settings">settings</string>
+    <string name="status_back">back</string>
+    <string name="settings_title">settings</string>
+    <string name="settings_api_key">api key</string>
+    <string name="settings_voice">voice</string>
+    <string name="settings_wake_word">wake word</string>
+    <string name="settings_theme">theme</string>
+    <string name="settings_phone_control">phone control</string>
+    <string name="value_not_set">not set</string>
+    <string name="value_on">on</string>
+    <string name="value_off">off</string>
+    <string name="value_black">black</string>
+    <string name="value_white">white</string>
+
+    <string name="action_paste">paste</string>
+    <string name="action_clear">clear</string>
+    <string name="action_save">save</string>
+    <string name="action_cancel">cancel</string>
+    <string name="action_test">test</string>
+    <string name="action_testing">testing</string>
+    <string name="action_play">play</string>
+    <string name="action_stop">stop</string>
+    <string name="action_app_info">app info</string>
+    <string name="action_open_accessibility">open accessibility</string>
+    <string name="action_allow">allow</string>
+    <string name="action_not_now">not now</string>
+    <string name="test_ok">ok</string>
+    <string name="test_failed">failed</string>
+    <string name="api_key_placeholder">paste gemini api key</string>
+    <string name="api_key_hint">Stored encrypted on this device only.</string>
+    <string name="accessibility_explainer_title">phone control</string>
+    <string name="accessibility_explainer_body">Jarvis uses Android Accessibility only when you ask it to interact with apps. It reads visible labels, performs one action at a time, and blocks banking, payment, wallet, authenticator, and password screens.</string>
+    <string name="accessibility_explainer_sideload">If Android 13+ blocks the toggle for a sideloaded APK: open app info, tap the three dots in the top-right corner, choose Allow restricted settings, then return and turn on Jarvis in Accessibility.</string>
+    <string name="battery_prompt_title">background listening</string>
+    <string name="battery_prompt_body">Allow Jarvis to ignore battery optimization so wake word listening stays reliable when the screen is off.</string>
+    <string name="cd_orb">Jarvis voice orb</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_toggle_wake_word">Toggle wake word listening</string>
+    <string name="cd_toggle_theme">Switch theme between black and white</string>
+</resources>
